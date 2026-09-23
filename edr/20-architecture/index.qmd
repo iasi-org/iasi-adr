@@ -1,0 +1,28 @@
+---
+title: "Arquitectura"
+---
+
+Esta sección reúne los Engineering Decision Records clasificados en el área **Arquitectura** (`20`).
+
+| ID | Título |
+|---|---|
+| [EDR-20001](EDR-20001.qmd) | Mantener iasi-edr como repositorio independiente |
+| [EDR-20002](EDR-20002.qmd) | Publicar iasi-edr como Quarto book estructurado |
+| [EDR-20003](EDR-20003.qmd) | Definir las áreas EDR en _iasi.yml |
+| [EDR-20004](EDR-20004.qmd) | Organizar físicamente los EDR por área |
+| [EDR-20005](EDR-20005.qmd) | Regenerar los índices EDR en pre-render |
+| [EDR-20006](EDR-20006.qmd) | Mantener la lógica específica de EDR fuera de iasi.quarto |
+| [EDR-20007](EDR-20007.qmd) | Separar la configuración común de los perfiles HTML y PDF |
+| [EDR-20008](EDR-20008.qmd) | Usar la navbar como navegación principal de iasi-edr en HTML |
+| [EDR-20009](EDR-20009.qmd) | Componer el estilo HTML con SCSS común y específico |
+| [EDR-20010](EDR-20010.qmd) | Mantener iasi-graphics deliberadamente simple |
+| [EDR-20011](EDR-20011.qmd) | Crear un espacio dedicado para capacidades agentic de IASI |
+| [EDR-20012](EDR-20012.qmd) | Separar el entorno de laboratorios mediante una máquina virtual dedicada |
+| [EDR-20013](EDR-20013.qmd) | Usar HTMLSlides para materializar Introducing IASI |
+| [EDR-20014](EDR-20014.qmd) | Mantener iasi-agent como proyecto separado de IASI |
+| [EDR-20015](EDR-20015.qmd) | Usar OpenCode como base inicial de iasi-agent |
+| [EDR-20016](EDR-20016.qmd) | Declarar cada proyecto IASI mediante _iasi.yml |
+| [EDR-20017](EDR-20017.qmd) | Separar proyecto IASI, repositorio Git y release |
+| [EDR-20018](EDR-20018.qmd) | Usar Ubuntu Server 24.04 LTS en iasi-tools |
+| [EDR-20019](EDR-20019.qmd) | Usar Ubuntu Server 24.04 LTS en iasi-ai |
+
